@@ -40,8 +40,6 @@ const currentVersion = computed(() => {
             v-for="version in versions"
             @click="versionKey = `${version.version}-${version.type}`"
             :key="`${version.version}-${version.type}`"
-            aria-label="Hobby"
-            aria-description="8GB, 4 CPUs, 160 GB SSD disk, $40 per month"
             class="relative block border-gray-300 cursor-pointer rounded-lg border bg-white px-6 py-4 shadow-sm focus:outline-none sm:flex sm:justify-between"
             :class="{
               '!border-indigo-600 ring-1 ring-indigo-600':

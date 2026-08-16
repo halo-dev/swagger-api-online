@@ -7,43 +7,53 @@
     "preview": "vp preview",
     "build-only": "vp build",
     "type-check": "vue-tsc --build --force",
-    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix --ignore-path .gitignore",
+    "lint": "eslint . --fix",
     "format": "vp fmt src/",
     "prepare": "vp config"
   },
   "dependencies": {
-    "@vueuse/core": "^11.3.0",
-    "@vueuse/router": "^11.3.0",
-    "swagger-ui-dist": "^5.32.6",
-    "vue": "^3.6.0-beta.15",
-    "vue-router": "^4.6.4"
+    "@vueuse/core": "^14.4.0",
+    "@vueuse/router": "^14.4.0",
+    "swagger-ui-dist": "^5.32.13",
+    "vue": "3.6.0-rc.4",
+    "vue-router": "^5.2.0"
   },
   "devDependencies": {
-    "@iconify/json": "^2.2.486",
-    "@rushstack/eslint-patch": "^1.16.1",
-    "@tsconfig/node20": "^20.1.9",
+    "@eslint/compat": "^2.1.0",
+    "@eslint/js": "^10.0.1",
+    "@iconify/json": "^2.2.517",
+    "@tsconfig/node20": "^20.1.10",
     "@types/node": "^20.19.43",
     "@types/swagger-ui-dist": "^3.30.6",
-    "@unocss/reset": "^66.7.2",
-    "@vitejs/plugin-vue": "^5.2.4",
-    "vite": "npm:@voidzero-dev/vite-plus-core@^0.1.24",
-    "@vue/eslint-config-prettier": "^9.0.0",
-    "@vue/eslint-config-typescript": "^13.0.0",
-    "@vue/tsconfig": "^0.5.1",
-    "eslint": "^8.57.1",
-    "eslint-plugin-vue": "^9.33.0",
-    "npm-run-all2": "^6.2.6",
-    "typescript": "~5.4.5",
-    "unocss": "^66.7.2",
-    "vite-plugin-vue-devtools": "^7.7.9",
-    "vite-plus": "^0.1.24",
-    "vue-tsc": "^2.2.12"
+    "@unocss/reset": "^66.7.5",
+    "@vitejs/plugin-vue": "^6.0.8",
+    "@vue/eslint-config-prettier": "^10.2.0",
+    "@vue/eslint-config-typescript": "^14.9.0",
+    "@vue/tsconfig": "^0.9.1",
+    "eslint": "^10.8.1",
+    "eslint-plugin-vue": "^10.10.0",
+    "npm-run-all2": "^9.0.3",
+    "typescript": "~6.0.3",
+    "unocss": "^66.7.5",
+    "vite": "npm:@voidzero-dev/vite-plus-core@0.2.9",
+    "vite-plugin-vue-devtools": "^8.2.1",
+    "vite-plus": "0.2.9",
+    "vue-tsc": "^3.3.10"
   },
   "packageManager": "pnpm@9.15.9",
   "pnpm": {
     "overrides": {
-      "vite": "npm:@voidzero-dev/vite-plus-core@latest",
-      "vitest": "npm:@voidzero-dev/vite-plus-test@latest"
+      "vite": "npm:@voidzero-dev/vite-plus-core@0.2.9",
+      "rollup": "4.62.4",
+      "tsx": "4.23.12"
+    },
+    "peerDependencyRules": {
+      "allowAny": [
+        "vite"
+      ],
+      "allowedVersions": {
+        "vite": "*"
+      }
     }
   }
 }
