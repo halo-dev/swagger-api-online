@@ -1,0 +1,14 @@
+allowBuilds:
+  '@scarf/scarf': true
+overrides:
+  rollup: 4.62.4
+  tsx: 4.23.12
+  vite@*: 'catalog:'
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: '*'
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@0.3.2
+  vite-plus: 0.3.2
