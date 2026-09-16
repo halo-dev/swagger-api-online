@@ -15,7 +15,7 @@ const currentVersion = computed(() => {
 
 <template>
   <div class="flex relative h-screen flex-col md:flex-row">
-    <div class="w-full md:w-64 flex-none sticky top-0 p-2 md:border-r">
+    <div class="w-full md:w-64 flex-none sticky top-0 p-2 md:border-r md:overflow-y-auto">
       <h2 class="font-semibold flex items-center gap-1.5">
         <div class="i-system-uicons:versions w-1em h-1em"></div>
         <div>版本</div>
