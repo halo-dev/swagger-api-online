@@ -7,8 +7,14 @@ export interface VersionInfo {
 }
 
 export function useVersion() {
-  const apiDocsVersions = import.meta.glob('@/assets/api-docs/**', { eager: true })
-  const apiDocsPaidVersions = import.meta.glob('@/assets/api-docs-paid/**', { eager: true })
+  const apiDocsVersions = import.meta.glob('@/assets/api-docs/**', {
+    query: '?url',
+    import: 'default'
+  })
+  const apiDocsPaidVersions = import.meta.glob('@/assets/api-docs-paid/**', {
+    query: '?url',
+    import: 'default'
+  })
 
   const freeVersions = [
     ...new Set(
